@@ -10,11 +10,11 @@ ESP32, sensor BMP280 (dirección 0x76), módulo MicroSD.
 - Abre y cierra el archivo en cada muestra para no perder datos
 
 ## Resultado de la prueba larga
-- Duración: [X] h
-- Filas registradas: [X]
-- Reinicios: [X]
-- Rango de temperatura: [min]–[max] °C
-- Diferencia máxima contra un termómetro: [X] °C
+- Duración: [3] h
+- Filas registradas: [3600]
+- Reinicios: [180]
+- Rango de temperatura: [13]–[15] °C
+- Diferencia máxima contra un termómetro: [1] °C
 
 ## Problemas que resolví
 - El pin CS de la SD no coincidía con el cableado (error 0x108)
